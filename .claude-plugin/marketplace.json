@@ -1,0 +1,15 @@
+{
+  "name": "yalla-bites",
+  "description": "Yalla Bites plugins for Claude Code",
+  "owner": {
+    "name": "Yalla Bites",
+    "url": "https://yallabites.com"
+  },
+  "plugins": [
+    {
+      "name": "yalla-bites",
+      "source": "./plugins/yalla-bites",
+      "description": "Order homemade food from Yalla Bites chefs: search dishes, build a cart and get a secure payment link."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "yalla-bites",
+  "displayName": "Yalla Bites",
+  "version": "0.1.0",
+  "description": "Order homemade food from Yalla Bites chefs: search dishes, build a cart, check out with a secure payment link and track orders.",
+  "author": {
+    "name": "Yalla Bites",
+    "url": "https://yallabites.com"
+  },
+  "homepage": "https://yallabites.com",
+  "repository": "https://github.com/yalla-bites/claude-plugins",
+  "keywords": [
+    "food",
+    "ordering",
+    "yalla-bites"
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://yallabites.com/privacy-policy"
+}
