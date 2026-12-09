@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "yalla-bites": {
-      "type": "http",
-      "url": "${YALLA_BITES_MCP_URL:-https://mcp.yallabites.com/mcp}"
-    }
-  }
-}

@@ -18,4 +18,4 @@ jobs:
           node-version: 24
       - run: npm install -g @anthropic-ai/claude-code@2.1.337
       - run: claude plugin validate . --strict
-      - run: claude plugin validate ./plugins/yalla-bites --strict --profile directory
+      - run: claude plugin validate ./plugins/yb --strict --profile directory

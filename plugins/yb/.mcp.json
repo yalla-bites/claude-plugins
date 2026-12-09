@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "yb": {
+      "type": "http",
+      "url": "${YB_MCP_URL:-https://mcp.yallabites.com/mcp}"
+    }
+  }
+}

@@ -1,8 +1,8 @@
 {
-  "name": "yalla-bites",
-  "displayName": "Yalla Bites",
+  "name": "yb",
+  "displayName": "YB",
   "version": "0.1.0",
-  "description": "Order homemade food from Yalla Bites chefs: search dishes, build a cart, check out with a secure payment link and track orders.",
+  "description": "Order homemade food from YB (Yalla Bites) chefs: search dishes, build a cart, check out with a secure payment link and track orders.",
   "author": {
     "name": "Yalla Bites",
     "url": "https://yallabites.com"
@@ -12,6 +12,7 @@
   "keywords": [
     "food",
     "ordering",
+    "yb",
     "yalla-bites"
   ],
   "license": "MIT",

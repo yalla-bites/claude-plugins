@@ -1,24 +1,24 @@
 ---
 name: order
-description: Order homemade food from Yalla Bites chefs. Use when the user wants to find food or a chef near them, order a dish, check their cart, pay, or track, cancel or reschedule a Yalla Bites order.
+description: Order homemade food from YB (Yalla Bites) chefs. Use when the user wants to find food or a chef near them, order a dish, check their cart, pay, or track, cancel or reschedule a Yalla Bites order.
 allowed-tools:
-  - mcp__plugin_yalla-bites_yalla-bites__get_user_addresses
-  - mcp__plugin_yalla-bites_yalla-bites__search_catalog_items
-  - mcp__plugin_yalla-bites_yalla-bites__search_chefs
-  - mcp__plugin_yalla-bites_yalla-bites__get_chef_menu
-  - mcp__plugin_yalla-bites_yalla-bites__get_item_details
-  - mcp__plugin_yalla-bites_yalla-bites__get_ordering_item
-  - mcp__plugin_yalla-bites_yalla-bites__get_cart
-  - mcp__plugin_yalla-bites_yalla-bites__get_checkout_availability
-  - mcp__plugin_yalla-bites_yalla-bites__get_checkout_session
-  - mcp__plugin_yalla-bites_yalla-bites__get_customer_orders
-  - mcp__plugin_yalla-bites_yalla-bites__get_customer_order
-  - mcp__plugin_yalla-bites_yalla-bites__get_delivery_status
+  - mcp__plugin_yb_yb__get_user_addresses
+  - mcp__plugin_yb_yb__search_catalog_items
+  - mcp__plugin_yb_yb__search_chefs
+  - mcp__plugin_yb_yb__get_chef_menu
+  - mcp__plugin_yb_yb__get_item_details
+  - mcp__plugin_yb_yb__get_ordering_item
+  - mcp__plugin_yb_yb__get_cart
+  - mcp__plugin_yb_yb__get_checkout_availability
+  - mcp__plugin_yb_yb__get_checkout_session
+  - mcp__plugin_yb_yb__get_customer_orders
+  - mcp__plugin_yb_yb__get_customer_order
+  - mcp__plugin_yb_yb__get_delivery_status
 ---
 
-# Order from Yalla Bites
+# Order from YB (Yalla Bites)
 
-The Yalla Bites tools act as the signed-in customer. If a tool says the user is not signed in, ask them to run `/mcp`, choose `plugin:yalla-bites:yalla-bites`, and sign in with their Yalla Bites account.
+The Yalla Bites tools act as the signed-in customer. If a tool says the user is not signed in, ask them to run `/mcp`, choose `plugin:yb:yb`, and sign in with their Yalla Bites account.
 
 ## Find food
 
