@@ -5,7 +5,7 @@ description: Order homemade food from YB (Yalla Bites) chefs. Use when the user 
 
 # Order from YB (Yalla Bites)
 
-The Yalla Bites tools act as the signed-in customer. If a tool says the user is not signed in, ask them to run `/mcp`, choose `plugin:yb:yb`, and sign in with their Yalla Bites account.
+The Yalla Bites tools act as the signed-in customer. If a tool says the user is not signed in, ask them to run `/mcp`, choose `plugin:yalla-bites:yb`, and sign in with their Yalla Bites account.
 
 ## Find food
 

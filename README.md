@@ -12,7 +12,7 @@ In Claude Code:
 
 ```
 /plugin marketplace add yalla-bites/claude-plugins
-/plugin install yb@yalla-bites
+/plugin install yalla-bites@yalla-bites
 ```
 
 Then follow the sign-in steps in the [plugin README](plugins/yb/README.md).

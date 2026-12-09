@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "yb",
+      "name": "yalla-bites",
       "source": "./plugins/yb",
       "description": "Order homemade food from YB (Yalla Bites) chefs: search dishes, build a cart and get a secure payment link."
     }

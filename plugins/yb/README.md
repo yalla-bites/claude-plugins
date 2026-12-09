@@ -6,12 +6,12 @@ Order homemade food from YB (Yalla Bites) chefs without leaving Claude Code. Ask
 
 ```
 /plugin marketplace add yalla-bites/claude-plugins
-/plugin install yb@yalla-bites
+/plugin install yalla-bites@yalla-bites
 ```
 
 ## Sign in
 
-1. Run `/mcp` and choose `plugin:yb:yb`.
+1. Run `/mcp` and choose `plugin:yalla-bites:yb`.
 2. Sign in with your Yalla Bites account in the browser and click **Allow**.
 
 You need a Yalla Bites account. Create one at [yallabites.com](https://yallabites.com), and save your address there for delivery.
@@ -24,7 +24,7 @@ Ask in plain words, for example:
 - "Order two chicken plates from the chef I ordered from last week, for pickup at 7"
 - "Where is my order?"
 
-You can also start the flow with `/yb:order`.
+You can also start the flow with `/yalla-bites:order`.
 
 Claude confirms the items and the total with you before it creates the payment link. Your order is placed only after you pay on the payment page. Claude asks before it changes your cart, your checkout or an order.
 
@@ -38,4 +38,4 @@ Read the [Yalla Bites privacy policy](https://yallabites.com/privacy-policy).
 
 ## Disconnect
 
-Run `/mcp`, choose `plugin:yb:yb`, and pick **Clear authentication**. To remove the plugin, run `/plugin uninstall yb@yalla-bites`.
+Run `/mcp`, choose `plugin:yalla-bites:yb`, and pick **Clear authentication**. To remove the plugin, run `/plugin uninstall yalla-bites@yalla-bites`.
