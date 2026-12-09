@@ -22,4 +22,5 @@ Then follow the sign-in steps in the [plugin README](plugins/yb/README.md).
 - Validate before you push: `claude plugin validate . --strict` and `claude plugin validate ./plugins/yb --strict --profile directory`. CI runs the same checks.
 - Bump `version` in `plugins/yb/.claude-plugin/plugin.json` on every release. Without a bump, `claude plugin update` keeps users on the cached copy.
 - Never rename the plugin. Change `displayName` for a new label.
-- To try the plugin against another server, start Claude Code with `YB_MCP_URL` set and `claude --plugin-dir ./plugins/yb`.
+- To test against staging, point the `url` in `plugins/yb/.mcp.json` at the staging server locally, start Claude Code with `claude --plugin-dir ./plugins/yb`, and don't commit that change. The directory requires a fixed public URL.
+- Keep skills free of `allowed-tools`: the directory accepts tools beyond Read, Grep, Glob and LS only from Verified organizations.
