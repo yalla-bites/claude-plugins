@@ -5,11 +5,11 @@ description: Order homemade food from YB (Yalla Bites) chefs. Use when the user 
 
 # Order from YB (Yalla Bites)
 
-The Yalla Bites tools act as the signed-in customer. If a tool says the user is not signed in, ask them to run `/mcp`, choose `plugin:yalla-bites:yb`, and sign in with their Yalla Bites account.
+The Yalla Bites tools act as the signed-in customer. If a tool says the user is not signed in, ask them to sign in to their Yalla Bites account again.
 
 ## Find food
 
-1. Call `get_user_addresses` and use the selected address's `lat` and `lng`. If there is none, ask which area they are in and search around it; for delivery, ask them to save the address at yallabites.com.
+1. Call `get_user_addresses` and use the selected address's `lat` and `lng`. If there is none, ask which area they are in and search around it; for delivery, ask them to save the address in their Yalla Bites account.
 2. Search with `search_catalog_items` (dishes) or `search_chefs`. `radius` is in meters: 15000 is about 10 miles.
 3. Open a chef with `get_chef_menu` (by slug) and a dish with `get_ordering_item` to see portions, required options and prices.
 
@@ -25,8 +25,8 @@ The Yalla Bites tools act as the signed-in customer. If a tool says the user is 
 3. `update_checkout_session`:
    - Pickup: `pickupTime` and `scheduledAt` set to the chosen slot start.
    - Delivery: `deliveryAddress` and `scheduledAt`. The delivery fee is quoted after this.
-4. `get_checkout_session`. Show the items, fees and `pricing.total`, and get a clear yes. Continue only when `canProceedToPayment` is true; otherwise read `canProceedToPaymentError`.
-5. `pay_checkout_session` with `expectedTotalCents` = `pricing.total` × 100. If it says the total changed, show the new total and ask again.
+4. `get_checkout_session`. Show the items, fees and the `total` in `pricing`, and get a clear yes. Continue only when `canProceedToPayment` is true; otherwise read `canProceedToPaymentError`.
+5. `pay_checkout_session` with `expectedTotalCents` set to that total × 100. If it says the total changed, show the new total and ask again.
 6. Give the user the payment link. The order is placed only after they pay on that page. Never say it is placed before that.
 
 ## After ordering
