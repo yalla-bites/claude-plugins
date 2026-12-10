@@ -4,7 +4,7 @@ The Yalla Bites marketplace for Claude Code.
 
 | Plugin | What it does |
 |---|---|
-| [YB](plugins/yb) | Order homemade food from YB (Yalla Bites) chefs: search dishes, build a cart, pay with a secure link and track orders. |
+| [Yalla Bites](plugins/yb) | Order homemade food from YB (Yalla Bites) chefs: search dishes, build a cart, pay with a secure link and track orders. |
 
 ## Install
 
