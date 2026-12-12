@@ -1,4 +1,4 @@
-# YB (Yalla Bites) for Claude Code
+# Yalla Bites for Claude Code
 
 Order homemade food from YB (Yalla Bites) chefs without leaving Claude Code. Ask for what you feel like eating, and Claude finds dishes and chefs near you, builds your cart, and gives you a secure payment link. You can also check on an order, see where your driver is, and cancel or answer a reschedule.
 
@@ -11,7 +11,7 @@ Order homemade food from YB (Yalla Bites) chefs without leaving Claude Code. Ask
 
 ## Sign in
 
-1. Run `/mcp` and choose `plugin:yalla-bites:yb`.
+1. Run `/mcp` and choose `plugin:yalla-bites:yalla-bites`.
 2. Sign in with your Yalla Bites account in the browser and click **Allow**.
 
 You need a Yalla Bites account. Create one at [yallabites.com](https://yallabites.com), and save your address there for delivery.
@@ -38,4 +38,4 @@ Read the [Yalla Bites privacy policy](https://yallabites.com/privacy-policy).
 
 ## Disconnect
 
-Run `/mcp`, choose `plugin:yalla-bites:yb`, and pick **Clear authentication**. To remove the plugin, run `/plugin uninstall yalla-bites@yalla-bites`.
+Run `/mcp`, choose `plugin:yalla-bites:yalla-bites`, and pick **Clear authentication**. To remove the plugin, run `/plugin uninstall yalla-bites@yalla-bites`.

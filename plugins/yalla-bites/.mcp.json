@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "yb": {
+    "yalla-bites": {
       "type": "http",
       "url": "https://mcp.yallabites.com/mcp"
     }
