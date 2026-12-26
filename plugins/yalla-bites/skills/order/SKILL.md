@@ -1,6 +1,6 @@
 ---
 name: order
-description: Order homemade food from YB (Yalla Bites) chefs. Use when the user wants to find food or a chef near them, order a dish, check their cart, pay, or track, cancel or reschedule a Yalla Bites order.
+description: Order food from YB (Yalla Bites) home chefs. Use when the user wants to find food or a chef near them, order a dish, check their cart, pay, or track, cancel or reschedule a Yalla Bites order.
 ---
 
 # Order from YB (Yalla Bites)
