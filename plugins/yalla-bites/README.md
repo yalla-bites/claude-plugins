@@ -1,6 +1,6 @@
 # Yalla Bites for Claude Code
 
-Order homemade food from YB (Yalla Bites) chefs without leaving Claude Code. Ask for what you feel like eating, and Claude finds dishes and chefs near you, builds your cart, and gives you a secure payment link. You can also check on an order, see where your driver is, and cancel or answer a reschedule.
+Order food from YB (Yalla Bites) home chefs without leaving Claude Code. Ask for what you feel like eating, and Claude finds dishes and chefs near you, builds your cart, and gives you a secure payment link. You can also check on an order, see where your driver is, and cancel or answer a reschedule.
 
 ## Install
 
